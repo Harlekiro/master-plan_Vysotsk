@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "pier",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "service_id": null, "service_na": "пирс", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.574096933666958, 60.641483362787454 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_na": "пирс", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.574995267356048, 60.637141577994136 ] } },
+{ "type": "Feature", "properties": { "service_id": null, "service_na": "пирс", "capacity": null }, "geometry": { "type": "Point", "coordinates": [ 28.579168516533457, 60.631834351728251 ] } }
+]
+}

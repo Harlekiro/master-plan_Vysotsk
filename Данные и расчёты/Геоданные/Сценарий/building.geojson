@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "building",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "с.ш": null, "в.д": null, "address": null, "number_of_": 1, "footprint_": "67845.71997970343", "is_living": 1, "living_are": null, "non_living": null, "build_floo": null, "population": "230" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 28.573433052241985, 60.622730176315194 ], [ 28.572221138509125, 60.624791092636166 ], [ 28.57732171456745, 60.625494117578043 ], [ 28.578558217854326, 60.623764097284926 ], [ 28.576450541797158, 60.623502173773851 ], [ 28.576682386163444, 60.623040356086143 ], [ 28.573433052241985, 60.622730176315194 ] ] ] ] } },
+{ "type": "Feature", "properties": { "с.ш": null, "в.д": null, "address": null, "number_of_": 1, "footprint_": "22081.636518388987", "is_living": 1, "living_are": null, "non_living": null, "build_floo": null, "population": "70" }, "geometry": { "type": "MultiPolygon", "coordinates": [ [ [ [ 28.572923697194849, 60.62602482233428 ], [ 28.574335840153143, 60.626162666296736 ], [ 28.576029006585738, 60.626400445747279 ], [ 28.57703366550632, 60.626465920940305 ], [ 28.577434123957175, 60.625697440562092 ], [ 28.573415488274854, 60.625139160821831 ], [ 28.572923697194849, 60.62602482233428 ] ] ] ] } }
+]
+}

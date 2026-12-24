@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "hotel",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:EPSG::32636" } },
+"features": [
+{ "type": "Feature", "properties": { "fid": 1, "service_id": 110, "service_name": "Гостиница", "capacity": 250 }, "geometry": { "type": "Point", "coordinates": [ 257857.450608245184412, 6730164.153365566395223, 0.0 ] } }
+]
+}

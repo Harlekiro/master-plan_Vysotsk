@@ -1,0 +1,15 @@
+momepy==1.0.0
+access==1.1.10.post3
+shapely==2.2.0
+networkx==3.7
+objectnat==3.2.1
+iduedu==3.8.0
+numpy==2.5.5
+geopandas==1.2.0
+libpysal==4.15.1
+pandas==3.1.1
+scipy==1.18.1
+pyproj==3.8.0
+matplotlib==3.11.2
+loguru==0.8.0
+tqdm==4.70.2
